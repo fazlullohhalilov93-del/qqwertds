@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS — Future Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-core">
+    <div class="loader-ring"></div>
+    <div class="loader-ring"></div>
+    <div class="loader-ring"></div>
+    <span class="loader-text">NEXUS</span>
+  </div>
+  <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+</div>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#hero" class="logo">
+    <span class="logo-mark">◈</span> NEXUS
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#tech">Технологии</a>
+    <a href="#products">Продукты</a>
+    <a href="#labs">Лаборатории</a>
+    <a href="#stats">Статистика</a>
+    <a href="#showcase">Showcase</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle" aria-label="Тема">
+      <span class="theme-icon">◐</span>
+    </button>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-badge" data-reveal>
+      <span class="pulse-dot"></span> Neural Interface v4.0 — Live
+    </div>
+    <h1 class="hero-title" data-reveal>
+      <span class="line">Технологии</span>
+      <span class="line gradient">будущего</span>
+      <span class="line">уже сегодня</span>
+    </h1>
+    <p class="hero-sub" data-reveal>
+      NEXUS создаёт нейроинтерфейсы, квантовые вычисления и автономные системы,
+      которые меняют представление о возможностях человека.
+    </p>
+    <div class="hero-cta" data-reveal>
+      <a href="#products" class="btn btn-primary">Исследовать <span>→</span></a>
+      <a href="#showcase" class="btn btn-ghost">Смотреть демо</a>
+    </div>
+    <div class="hero-metrics" data-reveal>
+      <div class="metric"><b data-count="128">0</b><span>Проектов</span></div>
+      <div class="metric"><b data-count="42">0</b><span>Стран</span></div>
+      <div class="metric"><b data-count="99" data-suffix="%">0</b><span>Точность</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span></span> Скролл</div>
+</section>
+
+<!-- TECH TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>NEURAL LINK</span><span>◈</span><span>QUANTUM CORE</span><span>◈</span>
+    <span>AI SYNAPSE</span><span>◈</span><span>HOLO DISPLAY</span><span>◈</span>
+    <span>BIO SENSOR</span><span>◈</span><span>EDGE COMPUTE</span><span>◈</span>
+    <span>NEURAL LINK</span><span>◈</span><span>QUANTUM CORE</span><span>◈</span>
+    <span>AI SYNAPSE</span><span>◈</span><span>HOLO DISPLAY</span><span>◈</span>
+  </div>
+</div>
+
+<!-- TECHNOLOGIES -->
+<section class="section tech" id="tech">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">// 01 — Технологии</span>
+      <h2 class="section-title">Ядро платформы <span class="gradient">NEXUS</span></h2>
+      <p class="section-desc">Четыре фундаментальные технологии, объединённые в единую экосистему.</p>
+    </div>
+    <div class="tech-grid">
+      <article class="tech-card" data-reveal>
+        <div class="tech-icon">🧠</div>
+        <h3>Neural Link</h3>
+        <p>Прямой интерфейс мозг-компьютер с задержкой менее 8 мс и адаптивной калибровкой.</p>
+        <ul><li>8 мс отклик</li><li>256 каналов</li><li>Bluetooth 6.0</li></ul>
+      </article>
+      <article class="tech-card" data-reveal>
+        <div class="tech-icon">⚛️</div>
+        <h3>Quantum Core</h3>
+        <p>Квантовый сопроцессор на 1024 кубитах для задач оптимизации и криптографии.</p>
+        <ul><li>1024 кубита</li><li>99.2% fidelity</li><li>Криогенное охлаждение</li></ul>
+      </article>
+      <article class="tech-card" data-reveal>
+        <div class="tech-icon">🤖</div>
+        <h3>AI Synapse</h3>
+        <p>Мультимодальная модель, понимающая текст, изображения, звук и сенсорные данные.</p>
+        <ul><li>1.8T параметров</li><li>Мультимодальность</li><li>On-device режим</li></ul>
+      </article>
+      <article class="tech-card" data-reveal>
+        <div class="tech-icon">🌐</div>
+        <h3>Holo Display</h3>
+        <p>Объёмная проекция без очков с углом обзора 360° и тактильной обратной связью.</p>
+        <ul><li>360° обзор</li><li>4K на слой</li><li>Haptic feedback</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section products" id="products">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">// 02 — Продукты</span>
+      <h2 class="section-title">Флагманские <span class="gradient">устройства</span></h2>
+      <p class="section-desc">Выберите категорию и добавьте в личный конфигуратор.</p>
+    </div>
+    <div class="filters" data-reveal>
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="neuro">Neuro</button>
+      <button class="filter-btn" data-filter="quantum">Quantum</button>
+      <button class="filter-btn" data-filter="display">Display</button>
+      <button class="filter-btn" data-filter="sensor">Sensors</button>
+    </div>
+    <div class="search-wrap" data-reveal>
+      <input type="text" id="productSearch" placeholder="Поиск продукта...">
+      <span class="search-icon">⌕</span>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+    <p class="empty-msg" id="emptyMsg" hidden>Ничего не найдено. Попробуйте другой запрос.</p>
+  </div>
+</section>
+
+<!-- LABS -->
+<section class="section labs" id="labs">
+  <div class="container labs-inner">
+    <div class="labs-copy" data-reveal>
+      <span class="eyebrow">// 03 — Лаборатории</span>
+      <h2 class="section-title">Исследования <span class="gradient">на границе</span> возможного</h2>
+      <p class="section-desc">Наши лаборатории в Токио, Цюрихе и Остине работают над технологиями следующего десятилетия.</p>
+      <div class="labs-list">
+        <div class="lab-item"><b>01</b><div><h4>Neuro-интерфейсы</h4><p>Считывание и декодирование сигналов коры головного мозга в реальном времени.</p></div></div>
+        <div class="lab-item"><b>02</b><div><h4>Квантовая криптография</h4><p>Защищённые каналы связи на основе запутанных частиц.</p></div></div>
+        <div class="lab-item"><b>03</b><div><h4>Автономные рои</h4><p>Самоорганизующиеся дроны для логистики и спасательных операций.</p></div></div>
+      </div>
+      <a href="#contact" class="btn btn-primary">Сотрудничество <span>→</span></a>
+    </div>
+    <div class="labs-visual" data-reveal>
+      <canvas id="labsCanvas"></canvas>
+      <div class="labs-badge">R&D • 2025</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section stats" id="stats">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">// 04 — Статистика</span>
+      <h2 class="section-title">NEXUS в <span class="gradient">цифрах</span></h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat" data-reveal><b data-count="128">0</b><span>Завершённых проектов</span></div>
+      <div class="stat" data-reveal><b data-count="42">0</b><span>Стран присутствия</span></div>
+      <div class="stat" data-reveal><b data-count="12" data-suffix="K+">0</b><span>Инженеров</span></div>
+      <div class="stat" data-reveal><b data-count="99" data-suffix="%">0</b><span>Довольных клиентов</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWCASE CAROUSEL -->
+<section class="section showcase" id="showcase">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">// 05 — Showcase</span>
+      <h2 class="section-title">Демонстрация <span class="gradient">возможностей</span></h2>
+    </div>
+  </div>
+  <div class="swiper showcaseSwiper" data-reveal>
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="show-card" style="background:linear-gradient(135deg,#001a2e,#003b5c)">
+          <span class="show-tag">Neuro</span>
+          <h3>Neural Link Pro</h3>
+          <p>Считывание мыслей с точностью 99.2%</p>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="show-card" style="background:linear-gradient(135deg,#1a0030,#4a0070)">
+          <span class="show-tag">Quantum</span>
+          <h3>Q-Core 1024</h3>
+          <p>1024 кубита в настольном формате</p>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="show-card" style="background:linear-gradient(135deg,#002b1a,#005c38)">
+          <span class="show-tag">AI</span>
+          <h3>Synapse Engine</h3>
+          <p>Мультимодальный интеллект для всех</p>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="show-card" style="background:linear-gradient(135deg,#2b0a00,#5c1a00)">
+          <span class="show-tag">Display</span>
+          <h3>Holo Deck</h3>
+          <p>Объёмная проекция 360°</p>
+        </div>
+      </div>
+    </div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container contact-inner">
+    <div class="contact-copy" data-reveal>
+      <span class="eyebrow">// 06 — Контакты</span>
+      <h2 class="section-title">Обсудим <span class="gradient">будущее</span>?</h2>
+      <p class="section-desc">Оставьте заявку — наш инженер свяжется с вами в течение 24 часов.</p>
+      <div class="contact-info">
+        <div><b>Email</b><span>hello@nexus.tech</span></div>
+        <div><b>Telegram</b><span>@nexus_tech</span></div>
+        <div><b>Офис</b><span>Токио • Цюрих • Остин</span></div>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm" data-reveal>
+      <div class="field"><label>Имя</label><input type="text" name="name" required placeholder="Ваше имя"></div>
+      <div class="field"><label>Email</label><input type="email" name="email" required placeholder="you@email.com"></div>
+      <div class="field"><label>Сообщение</label><textarea name="message" rows="4" required placeholder="Опишите задачу..."></textarea></div>
+      <button type="submit" class="btn btn-primary">Отправить <span>→</span></button>
+      <p class="form-msg" id="formMsg" hidden></p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#hero" class="logo"><span class="logo-mark">◈</span> NEXUS</a>
+      <p>Технологии будущего для людей.</p>
+      <div class="socials"><a href="#">X</a><a href="#">GitHub</a><a href="#">LinkedIn</a></div>
+    </div>
+    <div class="footer-col"><h4>Продукты</h4><a href="#products">Neural Link</a><a href="#products">Quantum Core</a><a href="#products">AI Synapse</a></div>
+    <div class="footer-col"><h4>Компания</h4><a href="#labs">Лаборатории</a><a href="#stats">О нас</a><a href="#contact">Контакты</a></div>
+    <div class="footer-col"><h4>Правовое</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+  </div>
+  <div class="footer-bottom container">
+    <span>© 2025 NEXUS Technologies. Все права защищены.</span>
+    <span>Made with ◈ in Tokyo</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+</body>
+</html>
